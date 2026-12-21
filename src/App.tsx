@@ -322,12 +322,7 @@ function DreamCard() {
       {/* Navy LBSNAA neck strap */}
       <div className="lanyard">
         <div className="strap-loop">
-          LBSNAA · ला. ब. शा. रा. प्र. अ.
-        </div>
-
-        <div className="strap-tail">
-          लाल बहादुर शास्त्री राष्ट्रीय प्रशासन अकादमी ·
-          LAL BAHADUR SHASTRI NATIONAL ACADEMY OF ADMINISTRATION
+          LBSNAA
         </div>
 
         <div className="metal-clip">
