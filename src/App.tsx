@@ -716,7 +716,7 @@ export default function App() {
       overflowY: "auto",
     }}
   >
-    <div style={{ fontSize: "clamp(20px, 5vw, 20px)", marginBottom: "8px" }}>
+    <div style={{ fontSize: "clamp(80px, 5vw, 80px)", marginBottom: "8px" }}>
   🌻💛
 </div>
 
