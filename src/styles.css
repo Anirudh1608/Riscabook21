@@ -161,3 +161,61 @@
   -webkit-backdrop-filter: blur(18px);
 }
 @media(max-width:650px){.illustration{height:88px}.illustration-birthday{height:100px}.illustration>span{font-size:54px}.illustration-instagram>span{font-size:58px;width:68px;height:68px}.illustration-twentyone{height:36px}.twentyone .illustration{height:36px}.twentyone .paper-inner h2{font-size:25px}.twentyone .tiny-note{font-size:11px;min-height:34px}.chat-notes .sticky{font-size:15px}.fiction-note{font-size:13px}}
+/* ===== LBSNAA STRAP LETTERING ===== */
+
+.strap-loop {
+  position: absolute;
+  top: 3px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  color: #ffffff;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-shadow: 0 1px 3px #000;
+  z-index: 3;
+  transform: none;
+}
+
+/* ===== ID CARD FLIP CORRECTION ===== */
+
+.id-holder {
+  transform-style: preserve-3d;
+  -webkit-transform-style: preserve-3d;
+}
+
+.id-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.id-front {
+  transform: rotateY(0deg);
+  -webkit-transform: rotateY(0deg);
+}
+
+.id-back {
+  transform: rotateY(180deg);
+  -webkit-transform: rotateY(180deg);
+}
+/* Keep birthday decorations fully visible */
+.final-overlay .yellow-heart {
+  font-size: 35px;
+}
+
+.final-overlay .sunflower {
+  font-size: 40px;
+}
+
+@media (max-width: 650px) {
+  .final-overlay .yellow-heart {
+    font-size: 28px;
+  }
+
+  .final-overlay .sunflower {
+    font-size: 32px;
+  }
+}
