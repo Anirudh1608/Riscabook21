@@ -716,7 +716,9 @@ export default function App() {
       overflowY: "auto",
     }}
   >
-    <div style={{ fontSize: 45 }}>💛🌻</div>
+    <div style={{ fontSize: "clamp(24px, 5vw, 30px)", marginBottom: "8px" }}>
+  💛🌻
+</div>
 
     <p style={{ letterSpacing: "4px", fontSize: 11 }}>
       A NEW CHAPTER BEGINS
