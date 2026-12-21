@@ -594,7 +594,7 @@ export default function App() {
             </button>
           </div>
 
-          {surprise && page === 20 && (
+          {surprise && page === 20 && !done && (
             <motion.div
               className="surprise-overlay"
               initial={{ opacity: 0 }}
@@ -655,6 +655,82 @@ export default function App() {
                 </div>
               )}
             </motion.div>
+)}
+          {done && (
+  <motion.div
+    initial={{ opacity: 0, scale: 0.95 }}
+    animate={{ opacity: 1, scale: 1 }}
+    transition={{ duration: 0.8 }}
+    style={{
+      position: "fixed",
+      inset: 0,
+      zIndex: 9999,
+      background: "linear-gradient(135deg, #f7e4bd, #fff5dc)",
+      display: "flex",
+      flexDirection: "column",
+      alignItems: "center",
+      justifyContent: "center",
+      textAlign: "center",
+      padding: "30px 20px",
+      color: "#654321",
+      overflowY: "auto",
+    }}
+  >
+    <div style={{ fontSize: 55 }}>💛🌻</div>
+
+    <p style={{ letterSpacing: "4px", fontSize: 11 }}>
+      A NEW CHAPTER BEGINS
+    </p>
+
+    <h1 style={{ fontSize: "clamp(30px, 6vw, 55px)" }}>
+      Happy Birthday,
+      <br />
+      Madam Ji! ❤️
+    </h1>
+
+    <p style={{
+      maxWidth: 550,
+      fontSize: 19,
+      lineHeight: 1.9,
+      fontStyle: "italic"
+    }}>
+      That's 21 pages… but there are still so many
+      stories waiting to be written. ❤️
+      <br /><br />
+      May your 21st year bring you happiness,
+      beautiful memories, exciting adventures,
+      and every dream your heart is chasing.
+      <br /><br />
+      Keep shining, keep exploring, and never
+      stop believing in yourself.
+      <br /><br />
+      With lots of love,
+      <br />
+      Your PA ❤️
+    </p>
+
+    <button
+      onClick={() => {
+        setDone(false);
+        setSurprise(false);
+        setShowCard(false);
+        setOpened(false);
+        setPage(0);
+      }}
+      style={{
+        marginTop: 25,
+        padding: "16px 28px",
+        border: "none",
+        borderRadius: 35,
+        background: "#79552f",
+        color: "white",
+        fontSize: 16,
+        cursor: "pointer",
+      }}
+    >
+      Read Our Scrapbook Again ↻
+    </button>
+  </motion.div>
 )}
         </section>
       )}
