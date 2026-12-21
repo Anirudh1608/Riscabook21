@@ -318,19 +318,24 @@ function DreamCard() {
 
   return (
     <div className="card-stage">
+
+      {/* Navy LBSNAA neck strap */}
       <div className="lanyard">
         <div className="strap-loop">
           LBSNAA · ला. ब. शा. रा. प्र. अ.
         </div>
+
         <div className="strap-tail">
-          लाल बहादुर शास्त्री राष्ट्रीय प्रशासन अकादमी · LAL BAHADUR SHASTRI
-          NATIONAL ACADEMY OF ADMINISTRATION
+          लाल बहादुर शास्त्री राष्ट्रीय प्रशासन अकादमी ·
+          LAL BAHADUR SHASTRI NATIONAL ACADEMY OF ADMINISTRATION
         </div>
+
         <div className="metal-clip">
           <span />
         </div>
       </div>
 
+      {/* Flipping ID card */}
       <motion.div
         className="id-holder"
         animate={{
@@ -342,60 +347,100 @@ function DreamCard() {
           stiffness: 90,
           damping: 15,
         }}
-        onClick={() => setFlipped((v) => !v)}
+        onClick={() => setFlipped(v => !v)}
         onPan={(e, info) =>
-          setAngle(Math.max(-9, Math.min(9, info.offset.x / 12)))
+          setAngle(
+            Math.max(-9, Math.min(9, info.offset.x / 12))
+          )
         }
       >
+
+        {/* FRONT SIDE */}
         <div className="id-face id-front">
-          <div className="id-heading">A DREAM IN THE MAKING</div>
+
+          <div className="id-heading">
+            A DREAM IN THE MAKING
+          </div>
 
           <div className="id-content">
+
             <div className="blur-photo">
               <div className="blur-head" />
               <div className="blur-shoulders" />
             </div>
 
             <div className="id-details">
-              <div className="hindi-name">ऋषिका यादव</div>
+              <div className="hindi-name">
+                ऋषिका यादव
+              </div>
+
               <strong>RISHIKA YADAV</strong>
+
               <b className="ias">IAS</b>
+
               <span>ID NO: FEB1331</span>
             </div>
+
           </div>
 
           <div className="dream-stamp">
             DREAM EDITION · FICTIONAL KEEPSAKE
           </div>
+
         </div>
 
+        {/* BACK SIDE */}
         <div className="id-face id-back">
-          <div className="back-stars">✦　✧　✦</div>
+
+          <div className="back-stars">✦ ✧ ✦</div>
+
           <h3>A dream worth chasing.</h3>
-          <p>One day, may this dream become your reality.</p>
+
           <p>
-            May you wear your dreams with confidence, serve with kindness and
-            make everyone who believes in you proud.
+            One day, may this dream become your reality.
           </p>
-          <p>Until then, keep working, keep dreaming and never give up.</p>
+
+          <p>
+            May you wear your dreams with confidence,
+            serve with kindness and make everyone who
+            believes in you proud.
+          </p>
+
+          <p>
+            Until then, keep working, keep dreaming
+            and never give up.
+          </p>
+
           <p>Your journey is just beginning.</p>
-          <strong>Happy 21st Birthday, Madam Ji. ❤️</strong>
-          <small>DREAM BIG. WORK HARD. SERVE WITH KINDNESS.</small>
+
+          <strong>
+            Happy 21st Birthday, Madam Ji. ❤️
+          </strong>
+
+          <small>
+            DREAM BIG. WORK HARD. SERVE WITH KINDNESS.
+          </small>
+
         </div>
 
         <div className="plastic-glare" />
+
       </motion.div>
 
-      <p className="flip-hint">Tap the card to turn it around 👀</p>
+      <p className="flip-hint">
+        Tap the card to turn it around 👀
+      </p>
 
       {flipped && (
         <p className="card-extra">
-          Today, it's just a little birthday surprise. But who knows… someday,
-          maybe this dream will have your real name on it. I'll be genuinely
-          happy to see you achieve everything you've ever dreamed of. Keep that
-          dream alive, Madam Ji. 🥹💛
+          Today, it's just a little birthday surprise.
+          But who knows… someday, maybe this dream will
+          have your real name on it. I'll be genuinely
+          happy to see you achieve everything you've ever
+          dreamed of. Keep that dream alive, Madam Ji. 🥹💛
         </p>
       )}
+
     </div>
   );
 }
@@ -676,7 +721,7 @@ export default function App() {
       overflowY: "auto",
     }}
   >
-    <div style={{ fontSize: 55 }}>💛🌻</div>
+    <div style={{ fontSize: 45 }}>💛🌻</div>
 
     <p style={{ letterSpacing: "4px", fontSize: 11 }}>
       A NEW CHAPTER BEGINS
