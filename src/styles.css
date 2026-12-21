@@ -11,5 +11,153 @@
 /* Let the page composition breathe instead of reserving space for missing photos. */
 .paper-inner h2{margin-top:10px}.page-body{max-width:100%;margin:10px 0}.scribble{margin-top:12px}.page-footer{z-index:2}.twentyone .illustration{height:52px}.twentyone .paper-inner h2{font-size:30px;margin:5px 0 8px}.twentyone .twenty-grid{margin-top:3px}.twentyone .tiny-note{min-height:38px}
 /* Lanyard material, stitched edges and card hardware. */
-.lanyard{border-width:22px;background:repeating-linear-gradient(90deg,#102746 0 2px,#1d3b61 3px 5px,#122c50 6px 8px);box-shadow:inset 0 0 0 1px #71849b,0 4px 8px #0004}.lanyard:after{content:"";position:absolute;inset:-15px -12px auto;height:8px;border-top:1px dashed #9aa8b9;opacity:.7}.strap-tail{box-shadow:inset 2px 0 3px #71849b,inset -2px 0 3px #07172c}.metal-clip{box-shadow:inset 2px 0 3px #fff8,2px 4px 5px #0005}.id-holder{perspective:1000px}.id-face{overflow:hidden}.blur-photo{background:linear-gradient(145deg,#aab4b8,#d6c5b1);box-shadow:inset 0 0 12px #52616b66}.blur-photo:after{backdrop-filter:blur(18px);background:linear-gradient(120deg,#e4ded4cc,#9aaab8cc)}
+/* REALISTIC THIN NAVY LBSNAA NECK STRAP */
+.card-stage {
+  position: relative;
+  max-width: 560px;
+  margin: 25px auto 0;
+  padding-top: 105px;
+  min-height: 440px;
+  perspective: 1200px;
+}
+
+/* Curved neck loop */
+.lanyard {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 170px;
+  height: 125px;
+  border: 10px solid #102746 !important;
+  border-bottom: 0;
+  border-radius: 90px 90px 0 0;
+  background: transparent;
+  box-shadow:
+    inset 2px 0 3px #71849b,
+    3px 4px 8px #0005;
+  z-index: 1;
+}
+
+/* Woven fabric detail */
+.lanyard::after {
+  content: "";
+  position: absolute;
+  inset: -7px -6px auto;
+  height: 115px;
+  border: 1px dashed #8294aa;
+  border-bottom: 0;
+  border-radius: 90px 90px 0 0;
+  opacity: .55;
+  pointer-events: none;
+}
+
+/* Repeated strap lettering */
+.strap-loop {
+  position: absolute;
+  top: -5px;
+  left: 0;
+  width: 100%;
+  color: #e1e7ee;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-align: center;
+  text-shadow: 0 1px 3px #000;
+}
+
+/* Hanging narrow fabric strap */
+.strap-tail {
+  position: absolute;
+  top: 90px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 30px;
+  height: 105px;
+  background: repeating-linear-gradient(
+    90deg,
+    #102746 0 3px,
+    #1d3b61 4px 6px,
+    #122c50 7px 9px
+  );
+  color: #e5eaf0;
+  font-size: 5px;
+  font-weight: bold;
+  writing-mode: vertical-rl;
+  letter-spacing: 1px;
+  padding: 4px 2px;
+  text-align: center;
+  border-left: 1px solid #71849b;
+  border-right: 1px solid #71849b;
+  box-shadow: 0 4px 8px #0005;
+  z-index: 2;
+}
+
+/* Silver metal connector */
+.metal-clip {
+  position: absolute;
+  top: 182px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 24px;
+  height: 34px;
+  border: 4px solid #b9c0c4;
+  border-radius: 7px;
+  background: linear-gradient(
+    90deg,
+    #737d83,
+    #f2f2ee,
+    #858e94
+  );
+  box-shadow: 0 3px 6px #0006;
+  z-index: 4;
+}
+
+.metal-clip span {
+  position: absolute;
+  bottom: -19px;
+  left: 3px;
+  width: 10px;
+  height: 17px;
+  border: 3px solid #aeb5b9;
+  border-radius: 8px;
+  background: linear-gradient(90deg,#777,#eee,#888);
+}
+
+/* ID card */
+.id-holder {
+  position: relative;
+  z-index: 5;
+  width: min(90%, 390px);
+  height: 235px;
+  margin: 30px auto 0;
+  transform-style: preserve-3d;
+  perspective: 1200px;
+  cursor: pointer;
+  touch-action: pan-y;
+}
+
+.id-face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.id-front {
+  transform: rotateY(0deg);
+}
+
+.id-back {
+  transform: rotateY(180deg);
+}
+
+/* Portrait remains intentionally blurred */
+.blur-photo {
+  background: linear-gradient(145deg,#aab4b8,#d6c5b1);
+  box-shadow: inset 0 0 12px #52616b66;
+}
+
+.blur-photo:after {
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
 @media(max-width:650px){.illustration{height:88px}.illustration-birthday{height:100px}.illustration>span{font-size:54px}.illustration-instagram>span{font-size:58px;width:68px;height:68px}.illustration-twentyone{height:36px}.twentyone .illustration{height:36px}.twentyone .paper-inner h2{font-size:25px}.twentyone .tiny-note{font-size:11px;min-height:34px}.chat-notes .sticky{font-size:15px}.fiction-note{font-size:13px}}
