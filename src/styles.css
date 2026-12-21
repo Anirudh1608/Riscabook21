@@ -252,3 +252,10 @@
     0 8px 18px #21160f30,
     inset 0 0 0 1px #fff;
 }
+/* Correct mirrored text on the back of the ID card */
+.id-back {
+  transform: rotateY(180deg) scaleX(-1) !important;
+  -webkit-transform: rotateY(180deg) scaleX(-1) !important;
+  backface-visibility: hidden !important;
+  -webkit-backface-visibility: hidden !important;
+}
