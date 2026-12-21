@@ -559,6 +559,10 @@ export default function App() {
               showCover={true}
               mobileScrollSupport={true}
               usePortrait={true}
+              startZIndex={0}
+              clickEventForward={true}
+              useMouseEvents={true}
+              swipeDistance={30}
               drawShadow={true}
               flippingTime={950}
               onFlip={handlePage}
