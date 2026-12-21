@@ -219,3 +219,36 @@
     font-size: 32px;
   }
 }
+/* FIX: Mobile 3D ID card flip */
+.id-holder {
+  filter: none !important;
+  transform-style: preserve-3d !important;
+  -webkit-transform-style: preserve-3d !important;
+  perspective: none !important;
+}
+
+.id-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden !important;
+  -webkit-backface-visibility: hidden !important;
+  transform-style: preserve-3d;
+  -webkit-transform-style: preserve-3d;
+}
+
+.id-front {
+  transform: rotateY(0deg) translateZ(1px) !important;
+  -webkit-transform: rotateY(0deg) translateZ(1px) !important;
+}
+
+.id-back {
+  transform: rotateY(180deg) translateZ(1px) !important;
+  -webkit-transform: rotateY(180deg) translateZ(1px) !important;
+}
+
+/* Keep card shadow on the faces, not the 3D parent */
+.id-face {
+  box-shadow:
+    0 8px 18px #21160f30,
+    inset 0 0 0 1px #fff;
+}
